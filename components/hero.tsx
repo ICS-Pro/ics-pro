@@ -1,3 +1,4 @@
+
 'use client'
 
 import { Headset, ShieldCheck, Clock } from 'lucide-react'
@@ -58,21 +59,14 @@ export function Hero() {
             {language === 'en' && (
               <h1
                 dir="ltr"
-                className="mt-6 text-[34.5px] font-extrabold leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-6xl"
+                className="mt-6 font-extrabold leading-[1.15] tracking-tight"
               >
-                {t.hero.title1}
-                <br />
-
-                <span>IT Support </span>
-
-                <span className="bg-gradient-to-r from-[#7db4ff] to-[#3884ff] bg-clip-text text-transparent">
-                  for
+                <span className="block text-[34px] text-white sm:text-5xl lg:text-[46px] xl:text-[52px]">
+                  Remote-First IT Solutions
                 </span>
 
-                <br />
-
-                <span className="bg-gradient-to-r from-[#7db4ff] to-[#3884ff] bg-clip-text text-transparent">
-                  {t.hero.title3}
+                <span className="mt-3 block bg-gradient-to-r from-[#7db4ff] to-[#3884ff] bg-clip-text text-[30px] text-transparent sm:text-[42px] lg:text-[40px] xl:text-[46px]">
+                  Business & Professional Clients
                 </span>
               </h1>
             )}
@@ -163,7 +157,9 @@ export function Hero() {
                   : ''
               }`}
             >
-              {language === 'ku' ? (
+              {language === 'en' ? (
+                'Remote Support | On-Site Support | IT Solutions | Technology Supplies'
+              ) : language === 'ku' ? (
                 <>
                   <bdi dir="ltr">IT Support</bdi>
                   <span>
