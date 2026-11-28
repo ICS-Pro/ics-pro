@@ -62,7 +62,7 @@ export function Hero() {
                 className="mt-6 font-extrabold leading-[1.15] tracking-tight"
               >
                 <span className="block text-[34px] text-white sm:text-5xl lg:text-[46px] xl:text-[52px]">
-                  Remote<span className="inline-block translate-y-[6px] ml-[0.06em]">-</span>First IT Solutions
+                  Remote<span className="inline-block translate-y-[4px] ml-[0.06em]">-</span>First IT Solutions
                 </span>
 
                 <span className="mt-3 block bg-gradient-to-r from-[#7db4ff] to-[#3884ff] bg-clip-text text-[30px] text-transparent sm:text-[42px] lg:text-[40px] xl:text-[46px]">
