@@ -78,11 +78,11 @@ export function Hero() {
                 className="mt-6 block text-[27px] font-extrabold leading-[1.45] tracking-tight sm:hidden"
               >
                 <span className="block whitespace-nowrap text-white">
-                  دعم تقني عن بُعد - وفي الموقع
+                حلول تقنية المعلومات – الدعم التقني عن بُعد أولاً
                 </span>
 
                 <span className="block whitespace-nowrap bg-gradient-to-r from-[#7db4ff] to-[#3884ff] bg-clip-text text-transparent">
-                  للشركات الصغيرة والمتوسطة
+                 للشركات والعملاء
                 </span>
               </h1>
             )}
@@ -93,12 +93,13 @@ export function Hero() {
                 dir="rtl"
                 className="mt-6 hidden font-extrabold leading-[1.3] tracking-tight sm:block"
               >
-                <span className="block whitespace-nowrap text-[38px] text-white md:text-[42px] lg:text-[44px] xl:text-[48px]">
-                  دعم تقني عن بُعد - وفي الموقع
+                <span className="block text-[38px] text-white md:text-[42px] lg:text-[44px] xl:text-[48px]">
+                حلول تقنية المعلومات –<br />
+  الدعم التقني عن بُعد أولاً
                 </span>
 
                 <span className="mt-2 block whitespace-nowrap bg-gradient-to-r from-[#7db4ff] to-[#3884ff] bg-clip-text text-[36px] text-transparent md:text-[40px] lg:text-[42px] xl:text-[46px]">
-                  للشركات الصغيرة والمتوسطة
+                 للشركات والعملاء
                 </span>
               </h1>
             )}
