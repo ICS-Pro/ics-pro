@@ -114,19 +114,22 @@ export function Hero() {
                 className="mx-auto mt-6 w-full max-w-full text-center font-extrabold leading-[1.3] tracking-tight sm:mx-0 sm:text-right"
               >
                 {/* KURDISH FIRST LINE */}
-                <span className="mx-auto block w-full whitespace-nowrap px-0 text-center text-[24px] leading-[1.5] text-white sm:px-0 sm:text-right sm:text-[34px] sm:leading-[1.3] lg:text-[38px] xl:text-[42px]">
+                <span className="mx-auto block w-full px-0 text-center text-[24px] leading-[1.5] text-white sm:px-0 sm:text-right sm:text-[34px] sm:leading-[1.3] lg:text-[38px] xl:text-[42px]">
                   {t.hero.title1}
                 </span>
 
-                {/* IT SUPPORT */}
+                {/* REMOTE-FIRST SUPPORT */}
                 <div
                   dir="ltr"
-                  className="mx-auto mt-4 flex w-full max-w-[390px] items-center justify-center gap-3 sm:mx-0 sm:max-w-none sm:gap-5 lg:translate-x-16"
+                  className="mx-auto mt-4 flex w-full max-w-[390px] items-center justify-center gap-2 sm:mx-0 sm:max-w-none sm:justify-start sm:gap-5 lg:translate-x-16"
                 >
                   <span className="h-1 min-w-0 flex-1 rounded-full bg-gradient-to-r from-transparent to-[#3884ff] sm:w-20 sm:flex-none" />
 
-                  <span className="shrink-0 text-[30px] font-extrabold text-white sm:text-[38px] lg:text-[42px] xl:text-[46px]">
-                    IT Support
+                  <span
+                    dir="rtl"
+                    className="min-w-0 text-center text-[19px] font-extrabold leading-relaxed text-white sm:shrink-0 sm:text-[30px] lg:text-[34px] xl:text-[38px]"
+                  >
+                    {t.hero.title2}
                   </span>
 
                   <span className="h-1 min-w-0 flex-1 rounded-full bg-gradient-to-r from-[#3884ff] to-transparent sm:w-20 sm:flex-none" />
@@ -163,15 +166,6 @@ export function Hero() {
             >
               {language === 'en' ? (
                 'Remote Support | On-Site Support | IT Solutions | Technology Supplies'
-              ) : language === 'ku' ? (
-                <>
-                  <bdi dir="ltr">IT Support</bdi>
-                  <span>
-                    {' '}
-                    ـی خێرا، پارێزراو و پیشەیی بۆ بزنسە بچووک و
-                    مامناوەندەکان و بەکارهێنەرانی ماڵەوە.
-                  </span>
-                </>
               ) : (
                 t.hero.description
               )}
